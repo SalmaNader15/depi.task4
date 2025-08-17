@@ -1,0 +1,121 @@
+*{
+margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    color: white; 
+    
+}
+ .nav-imgs{
+    gap: 30px;
+    display: flex;
+} 
+ /* <!--              sec2                           --> */ 
+.sec2{
+    display: flex;
+    justify-content: space-between;
+    line-height: 100%;
+    letter-spacing: 0;
+    background-image: url(../images/pngwing\ 1.png),radial-gradient(rgb(69, 69, 78)0%,#000 100%) ;
+    width: 100%;
+    height: 696px;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    padding: 45px 70px;
+    }
+.sec2-content1{
+    margin-top: 50px;
+    .num{
+        font-weight: 500;
+        font-size: 24px;
+        .one{
+            opacity: 50%;
+        }
+    }
+    h1{
+        font-weight: 400;
+        font-size: 24px;
+        margin-top: 20px;
+    }
+    p{
+    margin-top: 20px;
+    font-weight: 100;
+font-size: 16px;
+}
+}
+.sec2-content2{
+    margin-top: 100px;
+    .fruit{
+        display: flex;
+        
+        img{
+            margin-top: 40px;
+        }
+    }
+    h1,.heading{
+            font-weight: 700;
+            font-size: 64px;
+            margin-top: 30px;
+        }
+            p{
+                margin-top: 10px;
+                font-weight: 100;
+                font-size: 16px;
+            }
+}
+.sec2-icons{
+position: absolute;
+right: 0;
+top: 180px;
+background-color: #DEC700;
+border-top-left-radius: 40px;
+border-bottom-left-radius: 40px;
+width: 40px;
+height: 180px;
+display: flex;
+justify-content: center;
+align-items: center;
+    img{
+        height: 120px;
+        width: auto;
+    }
+}
+@media(max-width:1100px) and (min-width:656px){ 
+    
+    
+    .sec2{
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+        
+    }
+    .sec2-content1,.sec2-content2{
+            width: 100%;
+            margin-bottom: 30px;
+        }
+    }
+@media (max-width:655px)  {
+    
+    .sec2{
+        flex-direction: column;
+        }
+    .sec2-content1{
+            margin-top: 0px;
+    }
+    .sec2-content2{
+            width: 100%;
+            margin-top: 0px;
+            margin-bottom: 80px;
+        }
+
+    .sec2-content2{
+    h1{
+        font-size: 30px;
+        
+    }
+    .heading{
+        margin-top: 0px;
+    }
+    }
+} 
